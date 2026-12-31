@@ -1,0 +1,9 @@
+{
+  "version": "3.6.0",
+  "changelog": [
+    "Redesigned settings menu",
+    "Map stays hidden in the pause menu and SAMPFUNCS console",
+    "Removed unnecessary log writes",
+    "Cleaner marker text outline"
+  ]
+}
